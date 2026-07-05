@@ -1,0 +1,18 @@
+{
+  "error": false,
+  "message": "Berhasil ambil data",
+  "posts": [
+    {
+      "id": 1,
+      "sumberGambar": "@/assets/images/08.jpeg",
+      "judul": "Luar Mesjid Quba",
+      "keterangan": "Pemandangan hotel di luar Mesjid Quba"
+    },
+    {
+      "id": 2,
+      "sumberGambar": "@/assets/images/03.jpg",
+      "judul": "Miguel O'Hara",
+      "keterangan": "Spider-Man 2099"
+    }
+  ]
+}
